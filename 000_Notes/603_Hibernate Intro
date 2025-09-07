@@ -1,0 +1,14 @@
+What is Hibernate?
+------------------
+It is a pure Java Persistence Framework(ORM).
+
+- implementation of JPA Specification
+- Hibernate has a strong query language which is called Hibernate Query Language. It supports native SQL as well.
+
+
+Features of Hibernate
+=====================
+- ORM
+- Scalability and Reliability
+- High Performance: Hibernate has high performance due to various features like multiple fetch strategies, optimistic locking with automatic versioning and time stamping, caching, etc.
+- Idiomatic Persistence: Hibernate enables the development of persistent classes that follows object-oriented idioms like inheritance, composition, polymorphism, association, and the Java collections framework.

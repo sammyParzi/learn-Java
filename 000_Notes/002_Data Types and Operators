@@ -1,0 +1,19 @@
+Data Types and their default value and sizes
+============================================
+
+boolean     false       1bit
+char        '\u0000'    2byte
+byte        0           1byte
+short       0           2byte
+int         0           4byte
+long        0L          8byte
+float       0.0f        4byte
+double      0.0d        8byte
+
+
+Operators
+=========
+
+~x: gives the 2's complement of x.
+
+*) unsigned right shift: -1>>>2

@@ -1,0 +1,48 @@
+All such messages caused by events that deviate from their normal expected flow. And such events are called exceptions.
+
+Exception Heirarchy
+===================
+
+Throwable
+    Error
+    Exception
+        RuntimeException
+            ArithmeticException
+        IOException
+        ClassNotFoundException
+
+
+Types of Exceptions
+===================
+1. Checked Exceptions
+- occurs at compile time, and should be handled or declared for propagation.
+
+2. Unchecked Exceptions
+- occurs at runtime, and need not be handled or declared for propagation.
+
+Throwable Class methods
+=======================
+
+1. getMessage(): detailed exception description.
+2. printStackTrace(): detailed stack trace.
+3. toString(): short description
+
+
+User Defined Exceptions
+=======================
+
+1. throw keyword
+    throw new Exception("Not Allowed!");
+
+2. class MyException extends Exception()
+
+
+Handling Exception elsewhere / postponing it
+============================================
+
+1. throws keyword: postpone unhandled checked exception.
+
+
+Assert Keyword
+--------------
+- used to test the assumptions in the program.

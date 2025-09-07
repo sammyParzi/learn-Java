@@ -1,0 +1,5 @@
+- A class can host another class called inner class.
+- An inner class can contain member methods and member variables just as any other class.
+- Members of an instance of the inner class can access an instance of an outer class because an inner class is just another member of the outer class. Inner classes can also access the outer class's private members.
+- An inner class can be static.
+- An inner class can have private, protected, public, or package access.

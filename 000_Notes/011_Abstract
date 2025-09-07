@@ -1,0 +1,6 @@
+- An abstract class cannot be instantiated using the new keyword.
+- If a class has at least one abstract method, then the class must be declared as abstract.
+- An abstract class reference can be assigned an object of its subclass, thereby achieving run-time polymorphism.
+- Abstraction can be 0 to 100 percent.
+
+- Abstract class can have constructor

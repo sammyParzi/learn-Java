@@ -1,0 +1,23 @@
+Stack Memory
+------------
+- contains all the local variables, local references, and method invocations.
+
+
+Heap Memory
+-----------
+- All objects and arrays are stored in the heap memory.
+
+
+Automatic Garbage Collection
+============================
+
+*) finalize(): is used when certain objects are required to perform some action before they are destroyed.
+
+The garbage collector will free memory occupied by an object under three conditions:
+
+- When the reference of the object is set to null.
+
+- When the reference of the object is set to some new object such that no reference points to the previous object. In this class, the un-referenced previous object will be garbage collected.
+
+- When a reference is local to some method then it will be removed from the Stack as soon as the method is executed. If this reference is pointing to an object, that object will also be garbage collected.
+

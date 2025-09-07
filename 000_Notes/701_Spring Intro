@@ -1,0 +1,16 @@
+- Dependency Injection in Spring
+- Inversion of Control
+- POJO
+- Spring Container
+- Aspect Oriented Programming
+
+
+Spring Core Layer
+=================
+Core    beans       context
+aop     aspects     expression
+
+Spring Web Layer
+================
+web     webmvc      webflux
+websocket

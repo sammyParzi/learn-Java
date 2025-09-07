@@ -1,0 +1,29 @@
+Java Application
+    Persistent Object (Object that has representation in DB)
+    Hibernate ORM
+        Hibernate Config [XML/Java] (DB properties, mapping details)
+        Hibernate Mapping [XML/Annotation] (mapping b/w Classes and DB tables)
+Database
+
+
+Hibernate Configuration
+=======================
+used to provide information about where it can find the information of the mappings that is present between the Java classes and the related database tables.
+
+It contains:
+- Database connection settings
+- Hibernate properties
+- Resource details
+
+three ways to provide:
+- XML file
+- Java Class
+- Property file
+
+
+Hibernate Mapping
+=================
+
+two ways to provide Hibernate Mapping.
+- using XML
+- using Annotations

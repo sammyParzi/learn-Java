@@ -1,0 +1,10 @@
+Why Interface when abstract is there?
+
+Java does not support multiple inheritance, but using Interface we can implement multiple interfaces and ensure their functionalities.
+
+- variables are by default public final and static.
+- Methods are by default public and abstract.
+- interface cannot have private or protected members.
+
+
+Functional Interface: Lambda Expressions

@@ -1,0 +1,31 @@
+Collection
+    Queue
+        LinkedList
+    List
+        ArrayList
+        Vector
+    Set
+        HashSet
+            LinkedHashSet
+        SortedSet
+            TreeSet
+
+Map
+    HashMap
+        LinkedHashMap
+    SortedMap
+        TreeMap
+    ConcurrentMap
+        ConcurrentHashMap
+
+
+Basic methods of Collection
+===========================
+add(), addAll(), clear(), contains(), isEmpty(), iterator(), remove(),
+size(), toArray()
+
+Map.Entry... entrySet()
+
+
+
+

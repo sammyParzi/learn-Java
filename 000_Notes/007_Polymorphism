@@ -1,0 +1,19 @@
+The ability of an object to behave differently for the same method call is called polymorphism.
+
+Types of Polymorphism
+=====================
+
+Static Polymorphism
+    - method overloading, constructor overloading
+    - return type of method is not considered
+    - uses compile time binding
+    - method invoked is based on reference type
+    - child class type parameter is more preferred(String > Object)
+
+Dynamic Polymorphism
+    - method overriding
+    - child class redefine parent class method
+    - overridden method cannot have weaker priviledges.
+    - private methods cannot be overridden.
+    - runtime binding
+    - method invoked is based on object type

@@ -1,0 +1,20 @@
+Execution Process of Java application
+=====================================
+
+Source File --> Compiler --> Byte Code --> (JVM)
+
+(JVM) --> Class Loader --> Byte Code Verifier --> Interpreter/JIT Compiler --> Runtime --> (OS) --> (Hardware)
+
+
+
+Types of Classes in Java
+========================
+- Generics
+- Exceptions
+- Regular Expressions
+- Collections Framework
+- I/O Operations
+- Sonarlint
+- JDBC
+- Multi-threading
+- Concurrency

@@ -1,0 +1,10 @@
+Three Scopes
+============
+
+1. Local Variable: within method or loop
+
+2. Static Variable: declared within a class and can be accessed outside the class using class or object name.(Class Level variable)
+
+3. Instance Variable: used by objects only.
+
+4. static block executes only once irrespective of how many instances created for that class.

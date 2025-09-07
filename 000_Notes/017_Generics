@@ -1,0 +1,24 @@
+Generics are used for creating interfaces, methods, and classes that specify the object type on which they work as a parameter.
+
+Syntax: class class-name<type-parameter-list> { }
+
+Example: Object<String> ob = new Object<String>();
+
+Restrictions
+============
+- casting is eliminated.
+- We should not create an instance for the type parameter.
+- java.lang.Throwable class cannot be extended by the Generic class.
+- A generic type with primitive type cannot be used. It must always be used with a reference type.
+
+
+Generic Methods
+===============
+generic methods can perform operations on any kind of data as specified.
+
+Wildcards
+=========
+- ? extends T - Upper-bounded wildcard
+- ? super T - Lower-bounded wildcard
+- ? - Unbounded wildcard
+

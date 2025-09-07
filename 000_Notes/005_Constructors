@@ -1,0 +1,5 @@
+Special type of method without return type.
+Object gets initialized by constructor.
+
+1. Default
+2. Parameterized

@@ -1,0 +1,12 @@
+                char
+byte-->short-->int-->long-->float-->double
+
+
+2 Types
+=======
+
+1. Widening conversion/implicit
+    smaller to larger
+
+2. Narrowing conversion/explicit
+    larger to smaller

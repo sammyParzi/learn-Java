@@ -1,0 +1,32 @@
+Data Persistence
+================
+
+the phenomenon of making a modification permanent to the storage system.
+three components: data, medium, storage.
+
+data can be
+    raw data in form of bytes
+    java object
+
+mediums can be
+    I/O Streams and Serialization
+    JDBC
+    ORM like Hibernate
+
+
+Problem with Serialization
+--------------------------
+- Since storing and retrieval of the entire object graph is done at once, it is not a suitable approach while working with a large amount of data.
+- Concurrent access is not possible.
+- It provides no query capabilities.
+- The data cannot be retrieved without de-serialization.
+
+Problem with JDBC
+-----------------
+- SQL code has to be embedded within Java Programs which makes it non-portable.
+- it is the responsibility of the programmer to make sure that the data model and the object model are synchronized properly.
+
+
+
+
+

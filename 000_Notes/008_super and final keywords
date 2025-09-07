@@ -1,0 +1,20 @@
+Super usage
+===========
+
+- to invoke parent class constructor.(It must be the first statement in child class)
+
+- to access instance variable or method of parent class.(excluding private)
+
+
+Final Keyword
+=============
+
+final class X{}
+    - immutable class, object of this class cannot be modified.
+    - cannot be extended.
+
+final variable
+    - immutable
+
+final method()
+    - cannot be overriden

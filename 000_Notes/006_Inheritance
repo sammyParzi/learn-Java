@@ -1,0 +1,15 @@
+Two types of Inheritance allowed
+================================
+
+1. Single level
+2. Multi level
+
+- Hierarchical
+- Hybrid
+
+**Multiple Inheritance is not allowed in form of classes.
+
+Constructor chaining
+====================
+when subclass object is created, the super class is also invoked.
+** the order of constructor execution is from the root class constructor in the hierarchy to the subclass constructor.

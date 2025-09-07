@@ -1,0 +1,49 @@
+IO Operations
+    IO Stream
+    Byte Streams
+    Character Streams
+    Files
+    Serialization
+====================================================================
+
+InputStream
+    FileInputStream
+    FilterInputStream
+        BufferedInputStream
+        DataInputStream
+    ObjectInputStream
+OutputStream
+    FileOutputStream
+    FilterOutputStream
+        BufferedOutputStream
+        DataOutputStream
+    ObjectOutputStream
+
+Reader
+    InputStreamReader
+        FileReader
+    BufferedReader
+Writer
+    OutputStreamWriter
+        FileWriter
+    BufferedWriter
+
+
+- A stream is a data sequence flowing from source to destination. The data can simply be bytes, primitive data types, or Java objects. However, they internally work with sequences of bits (0s and 1s).
+
+- The source and destination can be anything that holds, generates or consumes data, e.g. file system, application program, peripheral devices like keyboard, console, etc.
+
+Data Streams
+============
+
+1. Byte Stream(8bit): to work with raw or binary data such as music, image...
+    uses InputStream and OutputStream
+
+2. Character Stream: to work with files containing Unicode characters(16bit).
+    uses Reader and Writer
+
+Note: Text files can also be read using byte stream classes provided the file contains only ASCII characters.
+
+
+
+

@@ -1,0 +1,5 @@
+A set of statements in sequence when executed quite independently from the rest of the execution is referred to as a thread.
+
+Thread Pool
+===========
+Multithreading is useful for application servers in the business application environments to maintain thread pools in order to serve multiple users parallelly. A thread pool is simply a group of ready-made threads that spawn newer ones with no overhead.
